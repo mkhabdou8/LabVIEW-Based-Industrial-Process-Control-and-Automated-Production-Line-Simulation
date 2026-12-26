@@ -52,3 +52,32 @@ The project was also built as a standalone executable application, allowing user
 ## Project Objective
 
 The objective of this project was to apply industrial process control and automation concepts by developing an integrated simulated production line, combining instrumentation, control logic, actuators, and an interactive monitoring interface.
+
+
+
+## Project Screenshots
+
+### 2. Front Panel Details
+
+Additional views showing different sections and controls of the HMI.
+![Front Panel](images/Front%20Panel.png)
+
+![Front Panel Part 1](images/Front%20Panel%20Part%201.png)
+
+![Front Panel Part 2](images/Front%20Panel%20Part%202.png)
+
+![Front Panel Part 3](images/Front%20Panel%20Part%203.png)
+
+![Front Panel Part 4](images/Front%20Panel%20Part%204.png)
+
+![Front Panel Part 5](images/Front%20Panel%20Part%205.png)
+
+![Front Panel Part 6](images/Front%20Panel%20Part%206.png)
+
+### 3. Automated Production Line Simulation
+
+The graphical simulation demonstrates the automated production process, including liquid handling, bottle filling, conveyor operation, and material handling.
+
+![Production Line Part 1](images/Production%20Line%20Part%201.png)
+
+![Production Line Part 2](images/Production%20Line%20Part%202.png)
