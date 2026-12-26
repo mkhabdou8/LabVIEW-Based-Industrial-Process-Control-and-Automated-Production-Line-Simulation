@@ -57,7 +57,7 @@ The objective of this project was to apply industrial process control and automa
 
 ## Project Screenshots
 
-### 2. Front Panel Details
+### 1. Front Panel Details
 
 Additional views showing different sections and controls of the HMI.
 ![Front Panel](images/Front%20Panel.png)
@@ -74,7 +74,7 @@ Additional views showing different sections and controls of the HMI.
 
 ![Front Panel Part 6](images/Front%20Panel%20Part%206.png)
 
-### 3. Automated Production Line Simulation
+### 2. Automated Production Line Simulation
 
 The graphical simulation demonstrates the automated production process, including liquid handling, bottle filling, conveyor operation, and material handling.
 
